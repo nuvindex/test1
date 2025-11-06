@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إنشاء حساب جديد</title>
+</head>
+<body style="background-color:#f0f2f5; font-family: Arial, sans-serif; direction: rtl;">
+
+  <div style="text-align:center; margin-top:50px;">
+    <h1 style="color:#1877f2; font-size:45px; margin-bottom:5px;">FaceConnect</h1>
+    <p style="font-size:20px; color:#333;">إنشاء حساب جديد</p>
+    <p style="color:#555; font-size:14px;">من السهل التسجيل والانضمام إلى الأصدقاء.</p>
+  </div>
+
+  <div style="background-color:white; width:400px; margin:20px auto; padding:20px; border-radius:10px; box-shadow:0 0 8px rgba(0,0,0,0.1);">
+
+    <form action="home.html" method="get">
+
+      <input type="text" name="fname" placeholder="الاسم الأول" 
+             style="width:48%; padding:10px; margin-bottom:10px; border:1px solid #ccc; border-radius:5px; font-size:14px;">
+      <input type="text" name="lname" placeholder="اسم العائلة" 
+             style="width:48%; padding:10px; margin-bottom:10px; border:1px solid #ccc; border-radius:5px; font-size:14px; float:left;">
+
+      <div style="clear:both;"></div>
+
+      <input type="text" name="email" placeholder="رقم الهاتف أو البريد الإلكتروني"
+             style="width:100%; padding:10px; margin-bottom:10px; border:1px solid #ccc; border-radius:5px; font-size:14px;" required>
+
+      <input type="password" name="password" placeholder="كلمة المرور الجديدة"
+             style="width:100%; padding:10px; margin-bottom:10px; border:1px solid #ccc; border-radius:5px; font-size:14px;" required>
+
+      <label style="font-size:13px; color:#555;">تاريخ الميلاد</label><br>
+      <input type="date" name="birthday" style="width:100%; padding:8px; margin-bottom:10px; border:1px solid #ccc; border-radius:5px;">
+
+      <label style="font-size:13px; color:#555;">النوع</label><br>
+      <label><input type="radio" name="gender" value="male"> ذكر</label>
+      <label><input type="radio" name="gender" value="female" style="margin-right:10px;"> أنثى</label>
+      <label><input type="radio" name="gender" value="other" style="margin-right:10px;"> آخر</label>
+
+      <p style="font-size:11px; color:#777; margin-top:10px;">
+        بالنقر على "إنشاء حساب"، فإنك توافق على شروطنا وسياسة الخصوصية.
+      </p>
+
+      <input type="submit" value="إنشاء حساب" 
+             style="width:60%; display:block; margin:15px auto; background-color:#42b72a; color:white; border:none; padding:10px; border-radius:5px; font-size:16px; cursor:pointer;">
+
+    </form>
+  </div>
+
+  <div style="text-align:center; margin-top:10px;">
+    <a href="login.html" style="color:#1877f2; text-decoration:none; font-size:14px;">هل لديك حساب بالفعل؟ تسجيل الدخول</a>
+  </div>
+
+</body>
+</html>
